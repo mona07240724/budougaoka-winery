@@ -1,0 +1,458 @@
+/* 全体のリセットと基本設定 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Serif JP', serif;
+  background-color: #F5EDE3;
+  color: #3E2C23;
+}
+
+/* ナビゲーションバー */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 90px;
+  background-color: #F5EDE3;
+}
+
+/* ロゴ */
+.logo {
+  width: 250px;
+  height: auto;
+  padding: 0px ;
+}
+
+/* デスクトップ用メニュー */
+.nav-links {
+  list-style: none; /* 黒丸を消す */
+  display: flex;
+  gap: 110px;
+  margin:  0px;
+  padding: 0px 90px;
+}
+
+.arrow {
+  width: 20px;
+  height: auto;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #3E2C23;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+    /* アイコンと文字を縦並びにする */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ハンバーガーボタン（最初は非表示） */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #3E2C23;
+  cursor: pointer;
+}
+
+
+
+/* ファーストビュー */
+.hero {
+  /* 左右に90pxの余白 */
+  margin: 0 90px;
+  /* 画像とキャッチコピーを重ねるための設定 */
+  position: relative;
+}
+
+/* ヒーロー画像 */
+.hero-image {
+  /* 横幅いっぱいに広げる */
+  width: 100%;
+  /* 高さを固定 */
+  height: 90vh;
+  /* 画像を切り抜いて表示 */
+  object-fit: cover;
+  /* ブロック要素にして余白をなくす */
+  display: block;
+}
+
+/* キャッチコピー */
+.hero-text {
+  /* 画像の上に重ねる */
+  position: absolute;
+  bottom: 260px;
+  left: 40px;
+  color: #ffffff;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 28px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Aboutセクション */
+.about {
+  padding: 80px 90px;
+}
+
+.about-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+/* セクション見出し */
+.section-title {
+/* 上・右・下だけ緑のボーダー（左は非表示） */
+border-top: 2px solid #2D5A3D;
+border-right: 2px solid #2D5A3D;
+border-bottom: 2px solid #2D5A3D;
+border-left: none;
+/* 内側の余白 */
+padding: 8px 20px 8px 90px;
+/* 左にはみ出させる */
+margin-left: -90px;
+/* インラインブロックにしてテキスト幅に合わせる */
+display: inline-block;
+width: 800px;
+}
+
+/* About左側の画像 */
+.about-image {
+  width: 40%;
+  flex-shrink: 0; /* 画像が縮まないようにする */
+}
+
+.about-body {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* About右側のテキスト */
+.about-text {
+  width: 60%;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Aboutの本文 */
+.about-text p {
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 16px;
+}
+
+
+/* Wineセクション */
+.wine {
+  padding: 80px 90px;
+}
+
+.wine-title {
+  margin-bottom: 40px;
+}
+
+/* カードを横並びにする */
+.wine-cards {
+  display: flex;
+  gap: 40px;
+}
+
+/* 各カード */
+.wine-card {
+  flex: 1;
+  border-left: 2px solid #2D5A3D;
+  padding-left: 20px;
+
+}
+
+/* カード内の画像 */
+.wine-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* カード内の商品名 */
+.wine-card h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px;
+  color: #722F37;
+  margin-bottom: 8px;
+}
+
+/* カード内の説明文 */
+.wine-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+/* 価格 */
+.price {
+  font-size: 14px;
+  color: #2D5A3D;
+  font-weight: 600;
+}
+
+
+/* Visitセクション */
+.visit {
+  padding: 80px 90px;
+}
+
+.visit-title {
+  margin-bottom: 40px;
+}
+
+/* 上段 */
+.visit-top {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.visit-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.visit-image {
+  width: 45%;
+  flex-shrink: 0;
+}
+
+.visit-text {
+  width: 55%;
+}
+
+.visit-text p {
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 16px;
+}
+
+/* 下段 */
+.visit-bottom {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.visit-info {
+  width: 55%;
+  border-left: 2px solid #2D5A3D;
+  padding-left: 20px;
+}
+
+.visit-info p {
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 8px;
+}
+
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 70%;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #F5EDE3;
+  box-shadow: 0 12px 42px rgba(0, 0, 0, 0.20);
+}
+
+.visit-image2 {
+  width: 45%;
+  flex-shrink: 0;
+}
+
+.visit-image2 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* フッター */
+.footer {
+  background-color: #F5EDE3;
+  padding: 60px 90px 40px 90px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  border-top: 0.5px solid #3E2C23;
+}
+
+/* フッターロゴ */
+.footer-logo img {
+  width: 160px;
+  height: auto;
+}
+
+/* フッター情報 */
+.footer-info p {
+  font-size: 14px;
+  line-height: 2;
+  color: #3E2C23;
+}
+
+/* コピーライト */
+.footer-copy {
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+  color: #3E2C23;
+  padding-top: 20px;
+  border-top: 0.5px solid rgba(62, 44, 35, 0.3);
+}
+
+
+
+
+/* =============================
+   スマホ用のスタイル
+   （画面幅768px以下に適用）
+============================= */
+@media (max-width: 768px) {
+
+  /* ナビゲーションバー */
+  .navbar {
+    padding: 16px 24px; /* 左右の余白を狭くする */
+  }
+
+  /* デスクトップ用メニューを非表示にする */
+  .nav-links {
+    display: none;
+  }
+
+  /* ハンバーガーボタンを表示する */
+  .hamburger {
+    display: block;
+  }
+
+  .hero {
+    margin: 0 24px; /* 左右の余白を狭くする */
+  }
+
+/* メニューが開いたときのスタイル */
+.nav-links {
+  display: none;
+  flex-direction: column; /* 縦並びにする */
+  align-items: center; /* 中央揃え */
+  justify-content: center; /* 縦方向も中央揃え */
+  position: absolute;
+  top: 90px; /* 画面の上端からnavbarの高さ分 */
+  left: 0; /* 画面の左端から */
+  width: 100vw;
+  transform: translateX(0);/* 画面の幅いっぱい */
+  height: 100vh; /* 画面の高さいっぱい */
+  background-color: rgba(62, 44, 35, 0.95); /* ダークブラウン・半透明 */
+  gap: 32px; /* メニュー項目の間隔 */
+  padding: 0; /* 余白をリセット */
+  z-index: 100; /* 他の要素より前面に表示 */
+  padding-top: 60px;
+  padding: 0;
+}
+
+/* メニューのリンクの色を白にする */
+.nav-links a {
+  color: #F5EDE3; /* ベージュ（白っぽい色） */
+  font-size: 24px;
+}
+
+/* Aboutセクション：縦並びにする */
+.about {
+  padding: 60px 24px;
+}
+
+.about-body {
+  flex-direction: column; /* 横並び→縦並びにする */
+}
+
+.about-image {
+  width: 60%; /* 横幅いっぱいに広げる */
+}
+
+.about-text {
+  width: 100%;
+}
+
+/* セクション見出し */
+.section-title {
+  width: 100%; /* 横幅いっぱいに広げる */
+  margin-left: -24px; /* スマホ用の余白に合わせる */
+  padding: 8px 20px 8px 24px;
+}
+
+/* Wineセクション：縦並びにする */
+.wine {
+  padding: 60px 24px;
+}
+
+.wine-cards {
+  flex-direction: column; /* 横並び→縦並びにする */
+}
+
+/* ワインカードの画像を元のサイズで表示する */
+.wine-card img {
+  height: auto; /* 高さを自動にして縦幅を元に戻す */
+}
+
+/* Visitセクション：縦並びにする */
+.visit {
+  padding: 60px 24px;
+}
+
+.visit-top {
+  flex-direction: column; /* 横並び→縦並びにする */
+}
+
+.visit-image {
+  width: 100%;
+}
+
+.visit-text {
+  width: 100%;
+}
+
+.visit-bottom {
+  flex-direction: column;
+}
+
+.visit-info {
+  width: 100%;
+}
+
+.visit-image2 {
+  width: 100%;
+}
+
+/* フッター：縦並びにする */
+.footer {
+  padding: 40px 24px;
+  flex-direction: column; /* 横並び→縦並びにする */
+  align-items: center;
+  gap: 32px;
+}
+}

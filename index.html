@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの指定 -->
+  <meta charset="UTF-8">
+  <!-- スマホ表示のための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- タブに表示されるタイトル -->
+  <title>葡萄ヶ丘ワイナリー</title>
+  <!-- Google Fontsの読み込み -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+  <!-- CSSファイルの読み込み -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header style="position: relative;">
+    <nav class="navbar">
+      <!-- ロゴ -->
+      <div class="logo-container">
+         <img src="images/budougaoka-logo4.png" alt="Budougaoka Winery Logo" class="logo">
+      </div>
+      <!-- ハンバーガーボタン（スマホ用） -->
+      <button class="hamburger" id="hamburgerBtn">&#9776;</button>
+      <!-- デスクトップ用メニュー -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">
+          <img src="images/arrow_down.png" alt="About" class="arrow">About
+        </a></li>
+        <li><a href="#wine">
+          <img src="images/arrow_down.png" alt="Wine" class="arrow">Wine
+        </a></li>
+        <li><a href="#visit">
+          <img src="images/arrow_down.png" alt="Visit" class="arrow">Visit
+        </a></li>
+        <li><a href="#contact">
+          <img src="images/arrow_down.png" alt="Contact" class="arrow">Contact
+        </a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+<!-- ファーストビュー -->
+<section class="hero">
+  <!-- 背景画像 -->
+  <img src="images/wine-hero.jpeg" alt="ぶどう畑の風景" class="hero-image">
+  <!-- キャッチコピー -->
+  <p class="hero-text">自然と人が紡ぐ、柏原の丘のワイン。</p>
+</section>
+
+
+
+<!-- Aboutセクション -->
+<section class="about" id="about">
+  <div class="about-title">
+    <h2 class="section-title">About — 葡萄ヶ丘ワイナリーについて</h2>
+  </div>
+  <div class="about-body">
+    <!-- 左側：画像 -->
+    <div class="about-image">
+    <img src="images/budoubatake.png" alt="ぶどう畑の写真">
+    </div>
+    <!-- 右側：テキスト -->
+    <div class="about-text">
+      <p>柏原の丘に広がるぶどう畑から生まれた、小さな家族経営のワイナリーです。</p>
+      <p>大阪府柏原市は古くからぶどう栽培が盛んな地域。この土地の恵みを活かし、一本一本丁寧に手づくりのワインを醸造しています。</p>
+      <p>「飲む人の日常にそっと寄り添うワイン」を目指して、自然と向き合いながら、心を込めてお届けします。</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Wineセクション -->
+<section class="wine" id="wine">
+  <div class="wine-title">
+    <h2 class="section-title">Our Wine</h2>
+  </div>
+  <div class="wine-cards">
+    <!-- ワイン1 -->
+    <div class="wine-card">
+      <img src="images/delaware-nouveau.png" alt="柏原デラウェア ヌーヴォー 2025">
+      <h3>柏原デラウェア ヌーヴォー 2025</h3>
+      <p>フレッシュな果実味とやさしい甘み。初心者にもおすすめの一本。</p>
+      <p class="price">1,800円（税込）</p>
+    </div>
+    <!-- ワイン2 -->
+    <div class="wine-card">
+      <img src="images/akawine.png" alt="河内ぶどう 赤 2024">
+      <h3>河内ぶどう 赤 2024</h3>
+      <p>柏原産マスカットベーリーAを使った、やわらかな渋みのライトボディ。</p>
+      <p class="price">2,400円（税込）</p>
+    </div>
+    <!-- ワイン3 -->
+    <div class="wine-card">
+      <img src="images/sirowine.png" alt="丘のしずく 白 2024">
+      <h3>丘のしずく 白 2024</h3>
+      <p>柏原デラウェアで仕上げた、すっきり爽やかな白ワイン。</p>
+      <p class="price">2,200円（税込）</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Visitセクション -->
+<section class="visit" id="visit">
+  <div class="visit-title">
+    <h2 class="section-title">Visit Us</h2>
+  </div>
+  <!-- 上段：画像左・テキスト右 -->
+  <div class="visit-top">
+    <div class="visit-image">
+      <img src="images/wine-glass.jpg" alt="ワインの試飲">
+    </div>
+    <div class="visit-text">
+      <p>葡萄ヶ丘ワイナリーでは、ぶどう畑の散策や醸造所の見学を随時受け付けています。</p>
+      <p>試飲もお楽しみいただけますので、お気軽にお越しください。</p>
+    </div>
+  </div>
+  <!-- 下段：営業情報左・画像右 -->
+  <div class="visit-bottom">
+    <div class="visit-info">
+      <p>営業時間：10:00〜17:00（水曜定休）</p>
+      <p>住所：大阪府XXX市XXX丁目X-X</p>
+      <p>TEL：072-XXX-XXXX</p>
+      <p>アクセス：近鉄大阪線「河内国分」駅より車で10分</p>
+      <img src="images/budou-banner.png" alt="収穫祭のバナー" class="banner">
+    </div>
+    <div class="visit-image2">
+      <img src="images/budou.jpg" alt="ぶどうの写真">
+    </div>
+  </div>
+</section>
+
+
+
+<!-- フッター -->
+<footer class="footer" id="contact">
+  <!-- 左側：ロゴ -->
+  <div class="footer-logo">
+    <img src="images/budougaoka-logo2.png" alt="Budougaoka Winery">
+  </div>
+  <!-- 右側：情報 -->
+  <div class="footer-info">
+    <p>住所：大阪府XXX市XXX丁目X-X</p>
+    <p>TEL：072-XXX-XXXX</p>
+    <p>Mail：info@budougaoka-winery.jp</p>
+    <p>Instagram：@budougaoka-winery</p>
+  </div>
+  <!-- コピーライト -->
+  <div class="footer-copy">
+    <p>© 2025 Budougaoka Winery</p>
+  </div>
+</footer>
+
+</html>
+
+<script>
+  // ハンバーガーボタンを取得する
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  // メニューを取得する
+  const navLinks = document.getElementById('navLinks');
+
+  // ハンバーガーボタンを押したときの動作
+  hamburgerBtn.addEventListener('click', function() {
+    // メニューが開いていたら閉じる、閉じていたら開く
+    if (navLinks.style.display === 'flex') {
+      navLinks.style.display = 'none';
+    } else {
+      navLinks.style.display = 'flex';
+    }
+  });
+</script>
+
+</body>
+</html>
